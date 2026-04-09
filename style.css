@@ -1,0 +1,196 @@
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f4f4f4;
+color:#222;
+}
+
+header{
+background:#2c6ed5;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+nav{
+margin-top:10px;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+main{
+padding:20px;
+max-width:1200px;
+margin:0 auto;
+}
+
+.hero{
+text-align:center;
+margin-bottom:30px;
+}
+
+.logo{
+width:350px;
+max-width:100%;
+margin-top:20px;
+}
+
+.card{
+background:white;
+padding:15px;
+margin:15px;
+display:inline-block;
+vertical-align:top;
+width:250px;
+border-radius:10px;
+box-shadow:0 0 5px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+.card img{
+width:100%;
+height:150px;
+object-fit:cover;
+border-radius:8px;
+}
+
+button{
+background:#2c6ed5;
+color:white;
+border:none;
+padding:10px 15px;
+margin-top:10px;
+cursor:pointer;
+border-radius:6px;
+}
+
+button:hover{
+background:#1f56aa;
+}
+
+input, textarea{
+width:300px;
+max-width:100%;
+padding:8px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
+
+.author{
+font-size:12px;
+}
+
+.modal{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.5);
+z-index:1000;
+}
+
+.modal-content{
+background:white;
+width:300px;
+padding:20px;
+margin:150px auto;
+text-align:center;
+border-radius:10px;
+}
+
+.sidebar{
+height:100%;
+width:0;
+position:fixed;
+z-index:1100;
+top:0;
+left:0;
+background:#1f3f75;
+overflow-x:hidden;
+transition:0.3s;
+padding-top:60px;
+}
+
+.sidebar a{
+padding:10px 20px;
+text-decoration:none;
+font-size:18px;
+color:white;
+display:block;
+}
+
+.sidebar a:hover{
+background:#2c6ed5;
+}
+
+.closebtn{
+position:absolute;
+top:10px;
+right:20px;
+font-size:30px;
+}
+
+.openbtn{
+font-size:18px;
+background:#2c6ed5;
+color:white;
+border:none;
+padding:10px 15px;
+cursor:pointer;
+margin:10px;
+border-radius:6px;
+}
+.profile-box{
+background:white;
+max-width:500px;
+margin:20px auto;
+padding:25px;
+border-radius:10px;
+box-shadow:0 0 5px rgba(0,0,0,0.2);
+text-align:center;
+}
+
+.avatar{
+width:150px;
+height:150px;
+object-fit:cover;
+border-radius:50%;
+margin-bottom:20px;
+border:3px solid #2c6ed5;
+}
+
+.lang-btn{
+background:white;
+color:#2c6ed5;
+border:none;
+padding:8px 12px;
+font-weight:bold;
+cursor:pointer;
+border-radius:5px;
+margin-top:10px;
+}
+
+#google_translate_element{
+position:absolute;
+top:20px;
+right:20px;
+}

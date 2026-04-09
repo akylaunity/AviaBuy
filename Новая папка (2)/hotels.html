@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AviaBuy - Отели</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="sidebar" class="sidebar">
+<a href="javascript:void(0)" class="closebtn" onclick="closeSidebar()">×</a>
+<a href="index.html">Главная</a>
+<a href="tickets.html">Билеты</a>
+<a href="hotels.html">Отели</a>
+<a href="sales.html">Акции</a>
+<a href="blog.html">Блог</a>
+<a href="jobs.html">Трудоустройство</a>
+<a href="contacts.html">Контакты</a>
+<a href="profile.html">Профиль</a>
+<a href="hotels.html">Отели</a>
+</div>
+
+<button class="openbtn" onclick="openSidebar()">☰ Меню</button>
+
+<header>
+<h1>AviaBuy</h1>
+
+<nav>
+<a href="index.html">Главная</a>
+<a href="tickets.html">Билеты</a>
+<a href="hotels.html">Отели</a>
+<a href="sales.html">Акции</a>
+<a href="blog.html">Блог</a>
+<a href="jobs.html">Трудоустройство</a>
+<a href="contacts.html">Контакты</a>
+<a href="profile.html">Профиль</a>
+<a href="hotels.html">Отели</a>
+</nav>
+
+<div id="google_translate_element"></div>
+</header>
+
+<main>
+<h2>Отели в разных городах</h2>
+
+<div class="card">
+<img src="images/hotel1.jpg" alt="Отель Минск">
+<h3>Минск</h3>
+<p>Hotel Minsk Palace</p>
+<p>Цена: 6 500 ₽ / ночь</p>
+<p>Звезды: ★★★★</p>
+<button>Забронировать</button>
+</div>
+
+<div class="card">
+<img src="images/hotel2.jpg" alt="Отель Москва">
+<h3>Москва</h3>
+<p>Grand Moscow Hotel</p>
+<p>Цена: 9 800 ₽ / ночь</p>
+<p>Звезды: ★★★★★</p>
+<button>Забронировать</button>
+</div>
+
+<div class="card">
+<img src="images/hotel3.jpg" alt="Отель Берлин">
+<h3>Берлин</h3>
+<p>Berlin Central Hotel</p>
+<p>Цена: 11 200 ₽ / ночь</p>
+<p>Звезды: ★★★★</p>
+<button>Забронировать</button>
+</div>
+
+<div class="card">
+<img src="images/hotel4.jpg" alt="Отель Париж">
+<h3>Париж</h3>
+<p>Paris Elegance Hotel</p>
+<p>Цена: 14 500 ₽ / ночь</p>
+<p>Звезды: ★★★★★</p>
+<button>Забронировать</button>
+</div>
+
+<div class="card">
+<img src="images/hotel5.jpg" alt="Отель Пекин">
+<h3>Пекин</h3>
+<p>Beijing Sky Hotel</p>
+<p>Цена: 10 700 ₽ / ночь</p>
+<p>Звезды: ★★★★</p>
+<button>Забронировать</button>
+</div>
+
+<div class="card">
+<img src="images/hotel6.jpg" alt="Отель Дубай">
+<h3>Дубай</h3>
+<p>Dubai Royal Resort</p>
+<p>Цена: 18 900 ₽ / ночь</p>
+<p>Звезды: ★★★★★</p>
+<button>Забронировать</button>
+</div>
+
+<div class="card">
+<img src="images/hotel7.jpg" alt="Отель Абу-Даби">
+<h3>Абу-Даби</h3>
+<p>Abu Dhabi Pearl Hotel</p>
+<p>Цена: 17 400 ₽ / ночь</p>
+<p>Звезды: ★★★★★</p>
+<button>Забронировать</button>
+</div>
+
+<div class="card">
+<img src="images/hotel8.jpg" alt="Отель Будапешт">
+<h3>Будапешт</h3>
+<p>Budapest River Hotel</p>
+<p>Цена: 8 900 ₽ / ночь</p>
+<p>Звезды: ★★★★</p>
+<button>Забронировать</button>
+</div>
+
+<div class="card">
+<img src="images/hotel9.jpg" alt="Отель Пхеньян">
+<h3>Пхеньян</h3>
+<p>Pyongyang City Hotel</p>
+<p>Цена: 7 300 ₽ / ночь</p>
+<p>Звезды: ★★★</p>
+<button>Забронировать</button>
+</div>
+
+</main>
+
+<footer>
+<p>© AviaBuy</p>
+<p class="author">Владислав Миночкин // Ярослав Зазулинский ИСП131</p>
+</footer>
+
+<script>
+function openSidebar(){
+document.getElementById("sidebar").style.width = "250px";
+}
+
+function closeSidebar(){
+document.getElementById("sidebar").style.width = "0";
+}
+
+function googleTranslateElementInit() {
+new google.translate.TranslateElement(
+{
+pageLanguage: 'ru',
+includedLanguages: 'ru,en',
+layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+},
+'google_translate_element'
+);
+}
+</script>
+
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</body>
+</html>

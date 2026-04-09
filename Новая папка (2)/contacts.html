@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AviaBuy - Контакты</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="sidebar" class="sidebar">
+<a href="javascript:void(0)" class="closebtn" onclick="closeSidebar()">×</a>
+<a href="index.html">Главная</a>
+<a href="tickets.html">Билеты</a>
+<a href="sales.html">Акции</a>
+<a href="blog.html">Блог</a>
+<a href="jobs.html">Трудоустройство</a>
+<a href="contacts.html">Контакты</a>
+<a href="profile.html">Профиль</a>
+<a href="hotels.html">Отели</a>
+</div>
+
+<button class="openbtn" onclick="openSidebar()">☰ Меню</button>
+
+<header>
+<h1>AviaBuy</h1>
+<nav>
+<a href="index.html">Главная</a>
+<a href="tickets.html">Билеты</a>
+<a href="sales.html">Акции</a>
+<a href="blog.html">Блог</a>
+<a href="jobs.html">Трудоустройство</a>
+<a href="contacts.html">Контакты</a>
+<a href="profile.html">Профиль</a>
+<a href="hotels.html">Отели</a>
+</nav>
+
+<div id="google_translate_element"></div>
+
+</header>
+
+<main>
+<h2>Контакты</h2>
+
+<p>Email: support@aviabuy.ru</p>
+<p>Телефон: +7(495) 777-77-77</p>
+<p>Telegram: @aviabuy</p>
+
+<h3>Форма обратной связи</h3>
+
+<form onsubmit="sendMessage(event)">
+<label>Имя</label><br>
+<input type="text" required><br><br>
+
+<label>Текст</label><br>
+<textarea rows="5" required></textarea><br><br>
+
+<button type="submit">Отправить</button>
+</form>
+</main>
+
+<footer>
+<p>© AviaBuy</p>
+<p class="author">Владислав Миночкин ИСП131</p>
+</footer>
+
+<script>
+function openSidebar(){
+document.getElementById("sidebar").style.width = "250px";
+}
+
+function closeSidebar(){
+document.getElementById("sidebar").style.width = "0";
+}
+
+function sendMessage(event){
+event.preventDefault();
+alert("Сообщение отправлено");
+}
+</script>
+
+<script>
+function openSidebar(){
+document.getElementById("sidebar").style.width = "250px";
+}
+
+function closeSidebar(){
+document.getElementById("sidebar").style.width = "0";
+}
+
+function googleTranslateElementInit() {
+new google.translate.TranslateElement(
+{
+pageLanguage: 'ru',
+includedLanguages: 'ru,en',
+layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+},
+'google_translate_element'
+);
+}
+</script>
+
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</body>
+</html>

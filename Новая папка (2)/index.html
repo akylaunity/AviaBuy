@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AviaBuy - Главная</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="sidebar" class="sidebar">
+<a href="javascript:void(0)" class="closebtn" onclick="closeSidebar()">×</a>
+<a href="index.html">Главная</a>
+<a href="tickets.html">Билеты</a>
+<a href="sales.html">Акции</a>
+<a href="blog.html">Блог</a>
+<a href="jobs.html">Трудоустройство</a>
+<a href="contacts.html">Контакты</a>
+<a href="profile.html">Профиль</a>
+<a href="hotels.html">Отели</a>
+</div>
+
+<button class="openbtn" onclick="openSidebar()">☰ Меню</button>
+
+<header>
+<h1>AviaBuy</h1>
+
+<nav>
+<a href="index.html">Главная</a>
+<a href="tickets.html">Билеты</a>
+<a href="sales.html">Акции</a>
+<a href="blog.html">Блог</a>
+<a href="jobs.html">Трудоустройство</a>
+<a href="contacts.html">Контакты</a>
+<a href="profile.html">Профиль</a>
+<a href="hotels.html">Отели</a>
+</nav>
+
+<div id="google_translate_element"></div>
+
+</header>
+
+<main>
+
+<section class="hero">
+
+<h2>Добро пожаловать в AviaBuy</h2>
+
+<p>
+AviaBuy — современная авиакомпания и сервис покупки авиабилетов.
+Мы предлагаем удобное бронирование, рейсы по России и за границу,
+а также выгодные акции для путешественников.
+</p>
+
+<img src="images/logo.png" class="logo" alt="Логотип AviaBuy">
+
+</section>
+
+<section>
+
+<h2>О компании</h2>
+
+<p>
+Компания AviaBuy была создана как авиасервис с удобной системой выбора билетов,
+разделом новостей, страницей трудоустройства, контактами и специальными предложениями.
+</p>
+
+<p>
+Наша цель — сделать покупку авиабилетов понятной, быстрой и удобной для пользователя.
+</p>
+
+</section>
+
+<section>
+
+<h2>Новости авиации</h2>
+
+<div class="card">
+<h3>Изменения международных маршрутов</h3>
+<p>
+Авиакомпании продолжают перестраивать часть рейсов из-за изменений
+в воздушном пространстве и логистике международных перевозок.
+</p>
+</div>
+
+<div class="card">
+<h3>Рост интереса к рейсам в Азию</h3>
+<p>
+В последние годы усилился спрос на направления в Турцию,
+ОАЭ, Китай и другие популярные страны.
+</p>
+</div>
+
+<div class="card">
+<h3>Обновление авиапарка</h3>
+<p>
+Многие авиаперевозчики модернизируют самолёты
+для повышения безопасности и комфорта пассажиров.
+</p>
+</div>
+
+</section>
+
+<section>
+
+<h2>Быстрые разделы</h2>
+
+<div class="card">
+<h3>Купить билет</h3>
+<p>Перейдите в раздел билетов и выберите подходящий рейс.</p>
+<a href="tickets.html"><button>Перейти</button></a>
+</div>
+
+<div class="card">
+<h3>Скидки и акции</h3>
+<p>Посмотрите спецпредложения и выгодные маршруты.</p>
+<a href="sales.html"><button>Открыть акции</button></a>
+</div>
+
+<div class="card">
+<h3>Работа в компании</h3>
+<p>Заполните анкету и отправьте заявку на трудоустройство.</p>
+<a href="jobs.html"><button>Открыть вакансии</button></a>
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<p>© AviaBuy</p>
+<p class="author">Владислав Миночкин // Ярослав Зазулинский ИСП131</p>
+
+</footer>
+
+<script>
+
+function openSidebar(){
+document.getElementById("sidebar").style.width = "250px";
+}
+
+function closeSidebar(){
+document.getElementById("sidebar").style.width = "0";
+}
+
+</script>
+
+<script>
+function googleTranslateElementInit() {
+new google.translate.TranslateElement(
+{
+pageLanguage: 'ru',
+includedLanguages: 'ru,en',
+layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+},
+'google_translate_element'
+);
+}
+</script>
+
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+</body>
+</html>
